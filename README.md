@@ -14,3 +14,10 @@ Curated List of Free APIs
   - `curl -H 'Accept: application/json' https://icanhazdadjoke.com/`
 - [official-joke-api](https://official-joke-api.appspot.com/random_joke)
   - `curl https://official-joke-api.appspot.com/random_joke`  
+
+## Astrology
+
+- [Vedika API](https://vedika.io)
+  - AI-powered Vedic astrology API with 108+ endpoints
+  - `curl https://api.vedika.io/sandbox/horoscope/daily?sign=aries`
+
